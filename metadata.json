@@ -1,0 +1,6 @@
+{
+  "name": "Kinetika — 5 Physics Arcade Games",
+  "description": "Five handcrafted HTML5 physics games featuring gravity orbits, pendulum demolition, alpine pinball, canyon landing, and ricochet squash with crisp keyboard controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
